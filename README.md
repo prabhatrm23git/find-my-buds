@@ -112,6 +112,6 @@ python -m unittest discover -s tests -v
 - **Access or scanning error:** Check Windows Bluetooth/privacy permissions and
   close other tools that may be controlling the Bluetooth adapter.
 
-##Disclosure
+## Disclosure
 
 - `Prime701ANC_BLE` is Prabhat's own buds.
